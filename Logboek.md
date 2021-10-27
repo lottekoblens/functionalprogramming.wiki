@@ -42,4 +42,4 @@ fetch("data.json")
   })
 ```
 
-Toen kregen we uitleg over functional programming en werd me duidelijk dat je alles dus in functies moet zetten die een input en output hebben.
+Toen kregen we uitleg over functional programming en werd me duidelijk dat je alles dus in functies moet zetten die een input en output hebben. En ik heb er toch voor gekozen om een visualisatie over favoriete huisdieren te maken in plaats van over de windrichtingen. Ik denk namelijk dat ik met de favoriete huisdieren meer ideeën voor een visualisatie kan bedenken.
