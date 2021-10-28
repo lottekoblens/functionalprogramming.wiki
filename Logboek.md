@@ -62,4 +62,6 @@ const new_huisdieren_lowercase = [];
         console.log(new_huisdieren_lowercase);
 ```
 
+## Dag 4
 
+In de ochtend kregen we uitleg over chaining en cleaning. 
