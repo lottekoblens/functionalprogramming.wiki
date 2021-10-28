@@ -1,13 +1,28 @@
-## Dag 1
+## Week 1
+
+### Dag 1
 
 Uitleg over tech track gehad, daarna enquête ingevuld. Daarvan kregen we een dataset en deze heb ik toen handmatig opgeschoond. Dit bleek alleen uiteindelijk niet helemaal de bedoeling te zijn geweest. 
 
-## Dag 2
-_Ochtend:_ We kregen eerst een recap van blok tech om hetgeen wat we daar hebben behandeld weer even op te frissen. 
+### Dag 2
+We kregen eerst een recap van blok tech om hetgeen wat we daar hebben behandeld weer even op te frissen. 
+Daarna zijn we gaan werken aan het opschonen van de dataset met behulp van functies in JavaScript. Ik liep tegen het probleem aan dat ik niet wist hoe ik de keys zou kunnen veranderen. Maylinn had dit wel voor elkaar gekregen en die heeft mij toen uitleg gegeven over hoe je het zou kunnen doen. Met onderstaande code heb ik het uiteindelijk voor elkaar gekregen:
 
-_Middag:_ Werken aan het opschonen van de dataset, hierbij heb ik hulp gehad van Maylinn om de keys te veranderen.
+```javascript
+for (let i = 0; i < data.length; i++) {
+          if (str !== new_key) {
+            Object.defineProperty(
+              data[i],
+              new_key,
+              Object.getOwnPropertyDescriptor(data[i], str)
+            );
+            delete data[i][str];
+            huisdieren.push(data[i].huisdier)
+          }
+        }
+```
 
-## Dag 3
+### Dag 3
 Na dag 2 had ik deze code:
 
 ``` javascript
@@ -44,7 +59,8 @@ fetch("data.json")
 
 Toen kregen we uitleg over functional programming en werd me duidelijk dat je alles dus in functies moet zetten die een input en output hebben. En ik heb er toch voor gekozen om een visualisatie over favoriete huisdieren te maken in plaats van over de windrichtingen. Ik denk namelijk dat ik met de favoriete huisdieren meer ideeën voor een visualisatie kan bedenken.
 
-Ik ben gaan kijken hoe .split() en .toLowerCase() werkt (terug te vinden in Research) en heb dit toegepast op mijn code.
+Ik ben gaan kijken hoe .split() en .toLowerCase() werken en heb dit toegepast op mijn code.
+Met .split kan je een string als het ware afbreken na bijvoorbeeld een spatie. Tussen de haakjes staan de seperator (in dit geval een spatie) en het limit (in dit geval 1). Hiermee geef ik aan dat de string moet worden gesplit, maar door het limit wordt alles wat na de spatie staat niet meer meegenomen. Dus niet meer opgeslagen in de nieuwe array.
 
 ``` javascript
 const new_huisdieren = [];
