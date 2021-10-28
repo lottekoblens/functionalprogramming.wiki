@@ -64,4 +64,70 @@ const new_huisdieren_lowercase = [];
 
 ## Dag 4
 
-In de ochtend kregen we uitleg over chaining en cleaning. 
+In de ochtend kregen we uitleg over chaining en cleaning. Dit ben ik toen zelf gaan toepassen in mijn eigen code. Ik had eerst drie functionaliteiten in één functie geplaatst en na de uitleg besefte ik dat dit niet goed was. Daar ben ik toen mee aan de slag gegaan en ik heb alle functionaliteiten ook hun eigen functie gegeven. Uiteindelijk heb ik toen één array in de console kunnen loggen, waarin mijn data die ik wil gaan gebruiken opgeschoond is.
+
+``` javascript
+function dataOpschonen() {
+  fetch("data.json")
+    .then(response => response.json())
+    .then(data => {
+
+      // functie waarmee de vraag wordt omgezet in alleen een woord 'huisdier'
+      function changeQuestionToWord(str) {
+        const new_key = 'huisdier';
+        const huisdieren = [];
+
+        for (let i = 0; i < data.length; i++) {
+          if (str !== new_key) {
+            Object.defineProperty(
+              data[i],
+              new_key,
+              Object.getOwnPropertyDescriptor(data[i], str)
+            );
+            delete data[i][str];
+            huisdieren.push(data[i].huisdier)
+          }
+        }
+        return huisdieren
+      }
+
+      // split na of zodat wanneer er hond of hamster is ingevuld, er alleen hond over blijft
+      function removeEverythingAfterOf(str, newData) {
+        const new_huisdieren = [];
+        for (let i = 0; i < newData.length; i++) {
+          const split = newData[i].split("of ", 1);
+          new_huisdieren.push(split[0]);
+        }
+        return new_huisdieren
+      }
+
+      // zet alle antwoorden om naar lowercase
+      function changeToLowercase(str, newData) {
+        let new_huisdieren_lowercase = [];
+        for (let i = 0; i < newData.length; i++) {
+          let lowercase = newData[i].toLowerCase();
+          new_huisdieren_lowercase.push(lowercase);
+        }
+        return new_huisdieren_lowercase
+      }
+
+      let dataWord = changeQuestionToWord('Wat is je favoriete soort huisdier?');
+      let removedOf = removeEverythingAfterOf('huisdier', dataWord);
+      let lowerCase = changeToLowercase('huisdier', removedOf);
+
+      let cleanedData = [];
+
+      for (let i = 0; i < data.length; i++) {
+        cleanedData.push({
+          huisdier: lowerCase[i]
+        })
+      }
+
+      console.log(cleanedData);
+
+    })
+
+}
+
+dataOpschonen();
+```
