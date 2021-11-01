@@ -172,3 +172,25 @@ function changeQuestionToWord(data) {
     }
 }
 ```
+
+## Week 2
+
+### Dag 1
+
+Ik ben op zoek gegaan naar een API. Er was een link gestuurd naar een website waarop populaire API's stonden, hierop heb ik gekeken en heb ik een API uitgezocht waar ik ook een leuke visualisatie mee kan maken. Ik heb de API 'Last FM' gekozen. Dit is een API waar er veel data over muziek beschikbaar is. Toen ben ik gaan kijken hoe ik de data kon gaan gebruiken, dus hoe haal ik de data binnen. Ik wilde dit weer met een fetch gaan doen, maar het werd mij vanuit de documentatie niet helemaal duidelijk hoe ik dit moest aanpakken. Suus heeft me toen even op weg geholpen door me een voorbeeld van haar te laten zien, zodat ik een beetje wist hoe ik het moest doen. Daar ben ik toen mee aan de slag gegaan en met de code die je hieronder ziet, heb ik de data kunnen inladen.
+
+``` javascript
+function dataOphalen() {
+    fetch("http://ws.audioscrobbler.com/2.0/?method=geo.gettoptracks&country=netherlands&api_key=f2ab12a57fcca396592451123c0c3ba1&format=json")
+        .then(response => response.json())
+        .then(data => {
+            EverythingToLowerCase(data)
+            console.log(data)
+            return data
+        }).then(cleanedData => {
+            console.log(cleanedData)
+        })
+}
+
+dataOphalen();
+```
