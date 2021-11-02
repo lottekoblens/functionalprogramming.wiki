@@ -1,0 +1,4 @@
+- [Home](https://github.com/lottekoblens/functionalprogramming/wiki)
+- [Logboek](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek)
+- [Research](https://github.com/lottekoblens/functionalprogramming/wiki/Research)
+- [Evaluatie](https://github.com/lottekoblens/functionalprogramming/wiki/Evaluatie)
