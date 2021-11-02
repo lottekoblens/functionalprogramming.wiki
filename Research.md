@@ -6,9 +6,24 @@ In functional programming wil je alles met functies doen. Deze functies hebben e
 ## .map
 Met de methode map() wordt er een nieuwe array gemaakt. Deze array wordt gevuld met de resultaten van het aanroepen van een opgegeven functie voor elk element in de aanroepende array. Map verandert overigens niet de originele array.
 
+## Object.defineProperty
+Met de methode Object.defineProperty() kan je een nieuwe eigenschap definiëren op een object of je kan een bestaande eigenschap op een object wijzigen. Hierbij wordt het object dan geretourneerd. De methode Object.defineProperty() heeft drie parameters: object, property en descriptor. Object is het object waarvan je een eigenschap wilt wijzigen. Property is de naam van de eigenschap waarin het moet worden verandert. En de desciptor is als het ware de key die verandert moet worden. In het geval van mijn code, zoals hieronder te zien.
+
+``` javascript
+function changeKey(data) {
+    // met behulp van een forEach verander ik de key van name in de array track naar nameSong
+    data.tracks.track.forEach(track => {
+       Object.defineProperty(track, 'nameSong', Object.getOwnPropertyDescriptor(track, 'name'));
+        delete track.name;
+    })
+    console.log(data.tracks.track)
+}
+```
+
 
 **Bronnen:**
 * Recio, S. (2019, 21 augustus). Functional Programming in JavaScript: How and Why - Bits and Pieces. Medium. Geraadpleegd op 28 oktober 2021, van https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
 * JSConf. (2016, 14 juni). Learning Functional Programming with JavaScript - Anjana Vakil - JSUnconf [Video]. YouTube. https://www.youtube.com/watch?v=e-5obm1G_FY
 * MDN Web Docs. (2021, 13 september). Array.prototype.map() - JavaScript | MDN. Geraadpleegd op 2 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map?retiredLocale=nl
 * W3Schools. (z.d.). JavaScript Array map() Method. Geraadpleegd op 2 november 2021, van https://www.w3schools.com/jsref/jsref_map.asp
+* W3 cub Docs. (z.d.). Object.defineProperty - JavaScript - W3cubDocs. Geraadpleegd op 2 november 2021, van https://docs.w3cub.com/javascript/global_objects/object/defineproperty
