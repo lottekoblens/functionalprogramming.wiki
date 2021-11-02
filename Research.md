@@ -11,3 +11,4 @@ Met de methode map() wordt er een nieuwe array gemaakt. Deze array wordt gevuld 
 * Recio, S. (2019, 21 augustus). Functional Programming in JavaScript: How and Why - Bits and Pieces. Medium. Geraadpleegd op 28 oktober 2021, van https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
 * JSConf. (2016, 14 juni). Learning Functional Programming with JavaScript - Anjana Vakil - JSUnconf [Video]. YouTube. https://www.youtube.com/watch?v=e-5obm1G_FY
 * MDN Web Docs. (2021, 13 september). Array.prototype.map() - JavaScript | MDN. Geraadpleegd op 2 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map?retiredLocale=nl
+* W3Schools. (z.d.). JavaScript Array map() Method. Geraadpleegd op 2 november 2021, van https://www.w3schools.com/jsref/jsref_map.asp
