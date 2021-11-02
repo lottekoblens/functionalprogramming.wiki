@@ -20,6 +20,39 @@ function changeKey(data) {
 }
 ```
 
+## Hoisting
+
+Functies en variabelen zijn hoisted. Hoisted houdt in dat de declaratie van een variabele of functie naar het begin van de scope verplaatst wordt. Hierdoor wordt het mogelijk om een functie of variabele te gebruiken voordat deze gedeclareerd is. Het maakt dan niet uit of het gaat om een globale of lokale scope, bij beide wordt het naar de top van de scope verplaatst.
+
+``` javascript
+x = 10; 
+
+elem = document.getElementById(“element”); 
+elem.innerHTML = x;                     
+
+var x; 
+```
+
+Zoals in de code te zien is, wordt de var pas onderaan de code gedeclareerd, maar wordt er bovenaan al een waarde aan meegegeven. De variabele wordt pas gedeclareerd nadat het al gebruikt is. Dit wordt dus mogelijk door hoisting.
+
+Met let en const werkt het anders, ze worden als het ware wel naar de bovenkant van het blok verplaatst, maar ze worden nog niet geïnitialiseerd.
+
+``` javascript
+
+fiets = “Driewieler”;
+let fiets;
+```
+
+Wanneer we bovenstaande code uitvoeren, krijg je een resultaat ReferenceError. Hoisting werkt hier dus niet.
+
+Bij const gebeurt het volgende:
+
+``` javascript
+fiets = “Driewieler”; 
+const fiets;
+``` 
+
+Wanneer deze code wordt gerund, vindt er een syntax error plaats waardoor de code simpelweg niet zal runnen. Bij const werkt hoisting dus ook niet.
 
 ## **Bronnen:**
 * Recio, S. (2019, 21 augustus). Functional Programming in JavaScript: How and Why - Bits and Pieces. Medium. Geraadpleegd op 28 oktober 2021, van https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
@@ -27,3 +60,5 @@ function changeKey(data) {
 * MDN Web Docs. (2021, 13 september). Array.prototype.map() - JavaScript | MDN. Geraadpleegd op 2 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map?retiredLocale=nl
 * W3Schools. (z.d.). JavaScript Array map() Method. Geraadpleegd op 2 november 2021, van https://www.w3schools.com/jsref/jsref_map.asp
 * W3 cub Docs. (z.d.). Object.defineProperty - JavaScript - W3cubDocs. Geraadpleegd op 2 november 2021, van https://docs.w3cub.com/javascript/global_objects/object/defineproperty
+* MDN. (2021, 28 maart). Hoisting - Woordenlijst | MDN. Geraadpleegd op 02 november 2021, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+* w3schools. (z.d.). JavaScript Hoisting. Geraadpleegd op 02 november 2021, van https://www.w3schools.com/js/js_hoisting.asp
