@@ -3,5 +3,6 @@
 - [Logboek](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek)
    - [Week 1](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek#week-1)
    - [Week 2](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek#week-2)
+   - [Week 3](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek#peer-review)
 - [Research](https://github.com/lottekoblens/functionalprogramming/wiki/Research)
 - [Evaluatie](https://github.com/lottekoblens/functionalprogramming/wiki/Evaluatie)
