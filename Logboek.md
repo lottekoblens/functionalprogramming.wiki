@@ -238,3 +238,18 @@ const filterDurationZero = data => {
         })
 }
 ```
+
+## Peer review
+
+* Houdt Nederlands of engels aan in je code, op dit moment is het een combinatie. Liefst Engels
+* Console.log in je productie code (haal deze weg voor de beoordeling).
+* Je gebruikt camelCasing en underscores in je code. Probeer 1 stijl aan te houden.
+* Probeer je code te moduleren (functions in een 'modules map'), als je daar nog de tijd voor hebt.
+* README kan wat uitgebreider en meer specifiek.
+
+Aanpassen naar aanleiding van feedback:
+* Alles in Engels gezet.
+* Console.log moet wel blijven staan, omdat daar mijn opgeschoonde data in getoond wordt.
+* Ik gebruik alleen nog camelCase.
+* Ik heb geen tijd gehad om mijn code te moduleren, dus dit heb ik niet toegepast.
+* README heb ik nog uitgebreid.
