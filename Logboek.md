@@ -247,7 +247,7 @@ const filterDurationZero = data => {
 * Probeer je code te moduleren (functions in een 'modules map'), als je daar nog de tijd voor hebt.
 * README kan wat uitgebreider en meer specifiek.
 
-Aanpassen naar aanleiding van feedback:
+### Aanpassingen naar aanleiding van feedback:
 * Alles in Engels gezet.
 * Console.log moet wel blijven staan, omdat daar mijn opgeschoonde data in getoond wordt.
 * Ik gebruik alleen nog camelCase.
