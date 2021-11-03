@@ -39,7 +39,7 @@ fetch("data.json")
 
 Toen kregen we uitleg over functional programming en werd me duidelijk dat je alles dus in functies moet zetten die een input en output hebben. Daar ben ik me meer in gaan verdiepen, zie daarvoor mijn [research](https://github.com/lottekoblens/functionalprogramming/wiki/Research).
 
-Ik ben de methodes spil en tolowercase gaan toepassen om mijn dataset verder te gaan opschonen.
+Ik ben de methodes split() en toLowerCase() gaan toepassen om mijn dataset verder te gaan opschonen. Met split() heb ik alles na een spatie verwijdert en met toLowerCase() heb ik alle values van de key 'huisdieren' naar lowercase verandert. 
 
 ```js
 const new_huisdieren = [];
