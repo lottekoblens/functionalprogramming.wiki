@@ -3,3 +3,36 @@ Ik zal de grotere stappen in mijn proces hier uitlichten met uitleg waarom ik be
 ### Start
 
 We startten met een dataset van de enquête die we aan het begin van het vak moesten invullen. Deze dataset moesten we gaan opschonen met behulp van functional programming. Dit was voor mij volkomen nieuw en daarom zeker in het begin ook erg lastig. 
+
+Om de data binnen te halen heb ik een fetch gebruikt. Toen dat was gelukt ben ik gaan kijken naar wat ik wilde gaan opschonen. Ik vond de keys erg onhandig om te gebruiken, omdat het een lange vraag was die spaties bevatte. Dus ik ben als eerst de key gaan veranderen. Met onderstaande code is dat toen gelukt. 
+
+``` javascript
+fetch("data.json")
+  .then(response => response.json())
+  .then(json => {
+    console.log(json);
+
+    // console.log(json[2]['Wat is je favoriete windrichting?']);
+
+    const objecten = Object.keys(json);
+    const old_key = 'Wat is je favoriete windrichting?';
+    const new_key = 'windrichting';
+    const windrichtingen = [];
+
+    for (let i = 0; i < json.length; i++) {
+      if (old_key !== new_key) {
+        Object.defineProperty(
+          json[i],
+          new_key,
+          Object.getOwnPropertyDescriptor(json[i], old_key)
+        );
+        delete json[i][old_key];
+        console.log(json[i].windrichting);
+      }
+    }
+    for (let i = 0; i < json.length; i++) {
+      windrichtingen.push(json[i].windrichting)
+    }
+
+  })
+```
