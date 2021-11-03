@@ -217,3 +217,24 @@ const changeKey = data => {
     })
 }
 ```
+
+### Dag 3
+
+Vandaag ben ik verder gegaan met de API data. Ik heb de values van duration en listeners van een string naar een Integer omgezet. En heb alle objecten uit m'n dataset gehaald als de duration gelijk was aan 0. Een nummer heeft namelijk altijd een duration die groter is dan 0 dus door de nummers eruit te halen die een duration hebben van 0 heb ik mijn dataset een beetje kunnen opschonen. Verder ben ik veel bezig geweest met de documentatie en het in orde maken van m'n readme en wiki.
+
+``` javascript 
+const stringToInteger = data => {
+    data.tracks.track.forEach(track => {
+        // zet string om naar Integer voor listeners en duration
+        track.listeners = parseInt(track.listeners);
+        track.duration = parseInt(track.duration);
+    })
+}
+
+const filterDurationZero = data => {
+    // verwijder objecten waarvan de duration = 0
+    return data.tracks.track.filter(track => {
+           return track.duration > 0;
+        })
+}
+```
