@@ -1,4 +1,5 @@
 - [Home](https://github.com/lottekoblens/functionalprogramming/wiki)
+- [Proces](https://github.com/lottekoblens/functionalprogramming/wiki/Proces)
 - [Logboek](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek)
    - [Week 1](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek#week-1)
    - [Week 2](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek#week-2)
