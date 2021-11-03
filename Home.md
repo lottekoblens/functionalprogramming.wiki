@@ -1,6 +1,6 @@
 Dit is mijn wiki van functional programming.
 
 Je kunt verschillende dingen in vinden:
-* [Logboek](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek)
-* [Research](https://github.com/lottekoblens/functionalprogramming/wiki/Research)
-* [Evaluatie](https://github.com/lottekoblens/functionalprogramming/wiki/Evaluatie)
+* [Logboek](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek): In mijn logboek heb ik elke dag bijgehouden wat ik heb gedaan.
+* [Research](https://github.com/lottekoblens/functionalprogramming/wiki/Research): Naar begrippen zoals functional programming en methodes als filter() heb ik research gedaan om het beter te begrijpen en daarmee ook beter zelf te kunnen gebruiken.
+* [Evaluatie](https://github.com/lottekoblens/functionalprogramming/wiki/Evaluatie): Ik heb een evaluatie geschreven van dit vak, functional programming. Ik heb hierbij beschreven hoe ik de afgelopen twee weken heb ervaren.
