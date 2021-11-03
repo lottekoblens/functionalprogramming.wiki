@@ -38,3 +38,21 @@ fetch("data.json")
 ```
 
 Toen kregen we uitleg over functional programming en werd me duidelijk dat je alles dus in functies moet zetten die een input en output hebben. Daar ben ik me meer in gaan verdiepen, zie daarvoor mijn [research](https://github.com/lottekoblens/functionalprogramming/wiki/Research).
+
+Ik ben de methodes spil en tolowercase gaan toepassen om mijn dataset verder te gaan opschonen.
+
+```js
+const new_huisdieren = [];
+        for (let i = 0; i < json.length; i++) {
+          const split = huisdieren[i].split(" ", 1);
+          new_huisdieren.push(split[0]);
+        }
+        console.log(new_huisdieren);
+
+const new_huisdieren_lowercase = [];
+        for (let i = 0; i < json.length; i++) {
+          const lowercase = new_huisdieren[i].toLowerCase();
+          new_huisdieren_lowercase.push(lowercase);
+        }
+        console.log(new_huisdieren_lowercase);
+```
