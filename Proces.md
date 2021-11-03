@@ -36,3 +36,5 @@ fetch("data.json")
 
   })
 ```
+
+Toen kregen we uitleg over functional programming en werd me duidelijk dat je alles dus in functies moet zetten die een input en output hebben. Daar ben ik me meer in gaan verdiepen, zie daarvoor mijn [research](https://github.com/lottekoblens/functionalprogramming/wiki/Research).
