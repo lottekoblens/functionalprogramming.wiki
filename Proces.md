@@ -56,3 +56,198 @@ const new_huisdieren_lowercase = [];
         }
         console.log(new_huisdieren_lowercase);
 ```
+
+### Chaining & cleaning
+
+Ik had eerst drie functionaliteiten in één functie geplaatst en na de uitleg over chaining en cleaning besefte ik dat dit niet goed was. Daar ben ik toen mee aan de slag gegaan en ik heb alle functionaliteiten ook hun eigen functie gegeven. Uiteindelijk heb ik toen één array in de console kunnen loggen, waarin mijn data die ik wil gaan gebruiken opgeschoond is.
+
+```js
+function dataOpschonen() {
+  fetch("data.json")
+    .then(response => response.json())
+    .then(data => {
+
+      // functie waarmee de vraag wordt omgezet in alleen een woord 'huisdier'
+      function changeQuestionToWord(str) {
+        const new_key = 'huisdier';
+        const huisdieren = [];
+
+        for (let i = 0; i < data.length; i++) {
+          if (str !== new_key) {
+            Object.defineProperty(
+              data[i],
+              new_key,
+              Object.getOwnPropertyDescriptor(data[i], str)
+            );
+            delete data[i][str];
+            huisdieren.push(data[i].huisdier)
+          }
+        }
+        return huisdieren
+      }
+
+      // split na of zodat wanneer er hond of hamster is ingevuld, er alleen hond over blijft
+      function removeEverythingAfterOf(str, newData) {
+        const new_huisdieren = [];
+        for (let i = 0; i < newData.length; i++) {
+          const split = newData[i].split("of ", 1);
+          new_huisdieren.push(split[0]);
+        }
+        return new_huisdieren
+      }
+
+      // zet alle antwoorden om naar lowercase
+      function changeToLowercase(str, newData) {
+        let new_huisdieren_lowercase = [];
+        for (let i = 0; i < newData.length; i++) {
+          let lowercase = newData[i].toLowerCase();
+          new_huisdieren_lowercase.push(lowercase);
+        }
+        return new_huisdieren_lowercase
+      }
+
+      let dataWord = changeQuestionToWord('Wat is je favoriete soort huisdier?');
+      let removedOf = removeEverythingAfterOf('huisdier', dataWord);
+      let lowerCase = changeToLowercase('huisdier', removedOf);
+
+      let cleanedData = [];
+
+      for (let i = 0; i < data.length; i++) {
+        cleanedData.push({
+          huisdier: lowerCase[i]
+        })
+      }
+
+      console.log(cleanedData);
+
+    })
+
+}
+
+dataOpschonen();
+```
+
+Met deze code staat nog steeds niet alles in een eigen functie. Ik moet bijvoorbeeld de fetch ook in een eigen functie zetten, zodat het echt functional programming wordt. Daar ben ik mee gaan oefenen en met de data van de enquête ben ik dan tot onderstaande code gekomen.
+
+```js
+function dataOphalen() {
+    fetch("data.json")
+        .then(response => response.json())
+        .then(data => {
+            changeQuestionToWord(data)
+            changeKey(data);
+            return data
+        }).then(cleanedData => {
+            console.log(cleanedData)
+        })
+}
+
+function changeQuestionToWord(data) {
+    for (let i = 0; i < data.length; i++) {
+        data[i]['Wat is je favoriete soort huisdier?'] = data[i]['Wat is je favoriete soort huisdier?'].toLowerCase();
+        console.log(data[i]['Wat is je favoriete soort huisdier?'])
+    }
+}
+```
+
+### API
+
+Toen was het zover dat we een API moesten gaan gebruiken. Ik heb gekozen voor de API van Last FM. Uit deze API kan ik data halen over muziek. Ik ben de data gaan inladen met fetch.
+
+```js
+function dataOphalen() {
+    fetch("http://ws.audioscrobbler.com/2.0/?method=geo.gettoptracks&country=netherlands&api_key=f2ab12a57fcca396592451123c0c3ba1&format=json")
+        .then(response => response.json())
+        .then(data => {
+            EverythingToLowerCase(data)
+            console.log(data)
+            return data
+        }).then(cleanedData => {
+            console.log(cleanedData)
+        })
+}
+
+dataOphalen();
+```
+
+Hierna ben ik data gaan verwijderen die ik niet ging gebruiken en ben ik een key aan gaan passen die voor mij niet duidelijk was. Er waren namelijk twee keys 'name'. Eentje was dan de naam van de artiest en de ander de naam van een nummer, dus ik ben de key van de naam van het nummer gaan aanpassen. Ik deed dit omdat ik een dataset wil hebben met alleen data die ik ga gebruiken en waarbij ik ook makkelijk kan begrijpen wat er in de dataset staat en er dus nergens verwarring kan ontstaan. Dit heb ik gedaan met onderstaande code:
+
+```js
+const deleteUnusedData = data => {
+    // gebruik forEach om te loopen over array track. Vervolgens verwijder ik de keys met hun value die ik niet nodig heb
+    data.tracks.track.forEach(track => {
+        delete track.image;
+        delete track.mbid;
+        delete track.streamable;
+    });
+}
+
+const changeKey = data => {
+    // met behulp van een forEach verander ik de key van name in de array track naar nameSong
+    data.tracks.track.forEach(track => {
+       Object.defineProperty(track, 'nameSong', Object.getOwnPropertyDescriptor(track, 'name'));
+        delete track.name;
+    })
+}
+```
+
+Hierna heb ik de values van duration en listeners van een string naar een Integer omgezet, zodat ik hier later eventueel berekeningen mee kan doen. En ik heb alle objecten uit m'n dataset gehaald waarbij de duration gelijk was aan 0. Een nummer heeft namelijk altijd een duration die groter is dan 0 dus door de nummers eruit te halen die een duration hebben van 0 heb ik mijn dataset een beetje kunnen opschonen. Verder ben ik veel bezig geweest met de documentatie en het in orde maken van m'n readme en wiki.
+
+### Code voor oplevering
+
+Dit is uiteindelijk de code die ik heb opgeleverd. Ik heb de peer review die ik heb gehad hierin verwerkt en de dataset opgeschoond. 
+
+```js
+const getData = () => {
+    //using fetch to get data from API
+    fetch("http://ws.audioscrobbler.com/2.0/?method=geo.gettoptracks&country=netherlands&api_key=f2ab12a57fcca396592451123c0c3ba1&format=json")
+        .then(response => response.json())
+        .then(data => {
+            // pass data to the functions
+            deleteUnusedData(data);
+            changeKey(data);
+            stringToInteger(data);
+            return data
+        }).then(cleanedData => {
+            let filteredData = filterDurationZero(cleanedData)
+            console.log(filteredData)
+        }).catch(err => {
+            // if something goes wrong, the error is displayed in the console
+            console.error(err)
+        })
+}
+
+const deleteUnusedData = data => {
+    // use forEach to loop over array track. Then I delete the keys with their value that I don't need
+    data.tracks.track.forEach(track => {
+        delete track.image;
+        delete track.mbid;
+        delete track.streamable;
+    });
+}
+
+const changeKey = data => {
+    // using a forEach to change the key from 'name' in the array track to 'nameSong'
+    data.tracks.track.forEach(track => {
+        Object.defineProperty(track, 'nameSong', Object.getOwnPropertyDescriptor(track, 'name'));
+        delete track.name;
+    })
+}
+
+const stringToInteger = data => {
+    data.tracks.track.forEach(track => {
+        // convert string to Integer for listeners and duration
+        track.listeners = parseInt(track.listeners);
+        track.duration = parseInt(track.duration);
+    })
+}
+
+const filterDurationZero = data => {
+    // remove objects whose duration equals to 0
+    return data.tracks.track.filter(track => {
+           return track.duration > 0;
+        })
+}
+
+getData();
+```
