@@ -54,6 +54,10 @@ const fiets;
 
 Wanneer deze code wordt gerund, vindt er een syntax error plaats waardoor de code simpelweg niet zal runnen. Bij const werkt hoisting dus ook niet.
 
+## .filter
+
+Met de methode filter() wordt een nieuwe array gemaakt met alle elementen die voldoen aan de voorwaarden van de geleverde functie. Dus alle elementen waarbij de functie true returned worden in de nieuwe array opgenomen. Met de methode filter() pas je dus de originele array niet aan, maar je stopt alles in een nieuwe array. 
+
 ## **Bronnen:**
 * Recio, S. (2019, 21 augustus). Functional Programming in JavaScript: How and Why - Bits and Pieces. Medium. Geraadpleegd op 28 oktober 2021, van https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
 * JSConf. (2016, 14 juni). Learning Functional Programming with JavaScript - Anjana Vakil - JSUnconf [Video]. YouTube. https://www.youtube.com/watch?v=e-5obm1G_FY
@@ -62,3 +66,5 @@ Wanneer deze code wordt gerund, vindt er een syntax error plaats waardoor de cod
 * W3 cub Docs. (z.d.). Object.defineProperty - JavaScript - W3cubDocs. Geraadpleegd op 2 november 2021, van https://docs.w3cub.com/javascript/global_objects/object/defineproperty
 * MDN. (2021, 28 maart). Hoisting - Woordenlijst | MDN. Geraadpleegd op 02 november 2021, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 * w3schools. (z.d.). JavaScript Hoisting. Geraadpleegd op 02 november 2021, van https://www.w3schools.com/js/js_hoisting.asp
+* Javascript return statement inside filter function, get uniques. Why code works? (2017, 30 maart). Stack Overflow. Geraadpleegd op 3 november 2021, van https://stackoverflow.com/questions/43114079/javascript-return-statement-inside-filter-function-get-uniques-why-code-works
+* MDN Web Docs. (2021b, november 1). Array.prototype.filter() - JavaScript | MDN. Geraadpleegd op 3 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter?retiredLocale=nl
