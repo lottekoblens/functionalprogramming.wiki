@@ -1,5 +1,7 @@
 ### Voor het cleanen van de data heb ik verschillende methodes gebruikt:
 
+Uitleg over de methodes is terug te vinden in mijn [research](https://github.com/lottekoblens/functionalprogramming/wiki/Research).
+
 * Fetch() voor het binnenhalen van de data.
 * ForEach() om over verschillende arrays te loopen en daarmee dingen kunnen aanpassen, zoals een key. En ik heb bepaalde properties verwijdert met behulp van een forEach(). 
 * Object.defineProperty() voor het aanpassen van een key.
