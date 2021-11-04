@@ -1,6 +1,6 @@
 Dit is mijn wiki van functional programming.
 
-Je kunt verschillende dingen in vinden:
+Je kunt hier verschillende dingen in vinden:
 * [Proces](https://github.com/lottekoblens/functionalprogramming/wiki/Proces): Ik heb een duidelijk overzicht gegeven van het proces. Hierbij laat ik zien welke belangrijke veranderingen ik heb gedaan en waarom ik deze heb gedaan.
 * [Research](https://github.com/lottekoblens/functionalprogramming/wiki/Research): Naar begrippen zoals functional programming en methodes als filter() heb ik research gedaan om het beter te begrijpen en daarmee ook beter zelf te kunnen gebruiken.
 * [Data Cleaning](https://github.com/lottekoblens/functionalprogramming/wiki/Data-cleaning): Ik heb kort op een rijtje gezet welke methodes en functie ik heb gebruikt om de data op te schonen.
