@@ -1,4 +1,4 @@
-Voor het cleanen van de data heb ik verschillende methodes gebruikt.
+### Voor het cleanen van de data heb ik verschillende methodes gebruikt:
 
 * Fetch() voor het binnenhalen van de data.
 * ForEach() om over verschillende arrays te loopen en daarmee dingen kunnen aanpassen, zoals een key. En ik heb bepaalde properties verwijdert met behulp van een forEach(). 
@@ -6,4 +6,4 @@ Voor het cleanen van de data heb ik verschillende methodes gebruikt.
 * Sort() voor het sorteren van mijn data op basis van de duration van een nummer.
 * Filter() om de objecten te verwijderen waarvan de duration gelijk is aan 0. Een nummer moet namelijk een duration heb die groter is dan 0, anders is er namelijk niks om af te spelen.
 
-Ik heb de functie parseInt() gebruikt om strings die in mijn objecten stonden om te zetten naar Integers.
+Verder heb ik de functie parseInt() gebruikt om strings die in mijn objecten stonden om te zetten naar Integers.
