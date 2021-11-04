@@ -239,6 +239,10 @@ const filterDurationZero = data => {
 }
 ```
 
+### Dag 4
+
+Vandaag heb ik de laatste dingen aan mijn code toegevoegd en aangepast. De code comments staan erbij en data is goed opgeschoond. Daarnaast heb ik mijn documentatie verder afgemaakt.
+
 ## Peer review
 
 * Houdt Nederlands of engels aan in je code, op dit moment is het een combinatie. Liefst Engels
