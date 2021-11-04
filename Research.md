@@ -5,7 +5,7 @@ In functional programming wil je alles met functies doen. Deze functies hebben e
 
 ## Fetch
 
-De methode fetch() heeft één argument. Dit argument is het pad naar de bron die opgehaald moet worden. De fetch returned dan een promise, die bestaat uit een object van de response. Deze response krijg je al als de server headers meegeeft als antwoord. Ook wanneer het een HTTP error is. 
+De methode fetch() heeft één argument. Dit argument is het pad naar de bron die opgehaald moet worden (de url). De fetch returned dan een promise, die bestaat uit een object van de response. Deze response krijg je al als de server headers meegeeft als antwoord. Ook wanneer het een HTTP error is. 
 
 ## .map
 Met de methode map() wordt er een nieuwe array gemaakt. Deze array wordt gevuld met de resultaten van het aanroepen van een opgegeven functie voor elk element in de aanroepende array. Map verandert overigens niet de originele array.
@@ -64,6 +64,7 @@ let newArray2 = array.forEach(item => {
 * Recio, S. (2019, 21 augustus). Functional Programming in JavaScript: How and Why - Bits and Pieces. Medium. Geraadpleegd op 28 oktober 2021, van https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
 * JSConf. (2016, 14 juni). Learning Functional Programming with JavaScript - Anjana Vakil - JSUnconf [Video]. YouTube. https://www.youtube.com/watch?v=e-5obm1G_FY
 * MDN Web Docs. (2021b, september 14). Fetch API - Web APIs | MDN. Geraadpleegd op 28 oktober 2021, van https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+* Kantor, I. (2020, 5 december). Fetch. Javascript.Info. Geraadpleegd op 4 november 2021, van https://javascript.info/fetch
 * MDN Web Docs. (2021, 13 september). Array.prototype.map() - JavaScript | MDN. Geraadpleegd op 2 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map?retiredLocale=nl
 * W3Schools. (z.d.). JavaScript Array map() Method. Geraadpleegd op 2 november 2021, van https://www.w3schools.com/jsref/jsref_map.asp
 * W3 cub Docs. (z.d.). Object.defineProperty - JavaScript - W3cubDocs. Geraadpleegd op 2 november 2021, van https://docs.w3cub.com/javascript/global_objects/object/defineproperty
