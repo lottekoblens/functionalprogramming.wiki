@@ -1,4 +1,12 @@
-### Voor het cleanen van de data heb ik verschillende methodes gebruikt:
+## Data verzamelen
+
+In de eerste week heb ik gewerkt met de dataset die we hebben gekregen na het invullen van de enquête.
+
+De tweede week moesten we een API gaan zoeken. Ik heb gekozen voor de API van Last.fm. Uit deze API kon verschillende data worden verzameld. Ik heb gekozen om de data van de populairste nummers van de laatste week in Nederland te gebruiken.
+
+## Data opschonen
+
+### Voor het opschonen van de data heb ik verschillende methodes gebruikt:
 
 Uitleg over de methodes is terug te vinden in mijn [research](https://github.com/lottekoblens/functionalprogramming/wiki/Research).
 
