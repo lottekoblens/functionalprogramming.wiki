@@ -80,7 +80,7 @@ const new_huisdieren_lowercase = [];
 
 ### Dag 4
 
-In de ochtend kregen we uitleg over chaining en cleaning. Dit ben ik toen zelf gaan toepassen in mijn eigen code. Ik had eerst drie functionaliteiten in één functie geplaatst en na de uitleg besefte ik dat dit niet goed was. Daar ben ik toen mee aan de slag gegaan en ik heb alle functionaliteiten ook hun eigen functie gegeven. Uiteindelijk heb ik toen één array in de console kunnen loggen, waarin mijn data die ik wil gaan gebruiken opgeschoond is.
+In de ochtend kregen we uitleg over chaining en cleaning. Dit ben ik toen zelf gaan toepassen in mijn eigen code. Ik had eerst drie functionaliteiten in één functie geplaatst en na de uitleg besefte ik dat dit niet goed was. Daar ben ik toen mee aan de slag gegaan en ik heb alle functionaliteiten ook hun eigen functie gegeven. Uiteindelijk heb ik toen één array in de console kunnen loggen, waarin mijn data die ik wil gaan gebruiken opgeschoond is. Ik heb wel veel moeite gehad om dit voor elkaar te krijgen en was op een gegeven moment even mijn motivatie kwijt om het te blijven proberen. Maar na even een rondje te hebben gelopen en te hebben overlegt met Suus over hoe ik het kon aanpakken, ben ik weer verder gegaan. Uiteindelijk is het dan ook gelukt. De tip die ik van Suus heb gekregen is dat ik hetgeen wat ik wil bereiken in allemaal kleine stapjes moet opdelen, zodat ik voor mezelf een duidelijk overzicht heb van welke functionaliteiten er moeten kijken.
 
 ``` javascript
 function dataOpschonen() {
