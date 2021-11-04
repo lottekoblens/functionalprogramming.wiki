@@ -82,3 +82,4 @@ const sortDuration = data => {
 * w3schools. (z.d.). JavaScript Hoisting. Geraadpleegd op 02 november 2021, van https://www.w3schools.com/js/js_hoisting.asp
 * Javascript return statement inside filter function, get uniques. Why code works? (2017, 30 maart). Stack Overflow. Geraadpleegd op 3 november 2021, van https://stackoverflow.com/questions/43114079/javascript-return-statement-inside-filter-function-get-uniques-why-code-works
 * MDN Web Docs. (2021b, november 1). Array.prototype.filter() - JavaScript | MDN. Geraadpleegd op 3 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter?retiredLocale=nl
+* MDN Web Docs. (2021c, oktober 15). Array.prototype.sort() - JavaScript | MDN. Geraadpleegd op 4 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
