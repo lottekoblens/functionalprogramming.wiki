@@ -5,7 +5,7 @@
    - [API](https://github.com/lottekoblens/functionalprogramming/wiki/Proces#api)
    - [Code voor oplevering](https://github.com/lottekoblens/functionalprogramming/wiki/Proces#code-voor-oplevering)
 - [Research](https://github.com/lottekoblens/functionalprogramming/wiki/Research)
-- [Data](https://github.com/lottekoblens/functionalprogramming/wiki/Data-cleaning)
+- [Data](https://github.com/lottekoblens/functionalprogramming/wiki/Data)
 - [Logboek](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek)
    - [Week 1](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek#week-1)
    - [Week 2](https://github.com/lottekoblens/functionalprogramming/wiki/Logboek#week-2)
