@@ -60,6 +60,16 @@ let newArray2 = array.forEach(item => {
 })
 ```
 
+## .sort
+
+De methode sort() sorteert de elementen van een array op hun plaats en returned de gesorteerde array. Hierbij is de volgorde standaard oplopend. Ik wilde het juist aflopend, dus hier heb ik mijn code op aangepast.
+
+```js
+const sortDuration = data => {
+    data.tracks.track.sort((low, high) => high.duration - low.duration);
+}
+```
+
 ## **Bronnen:**
 * Recio, S. (2019, 21 augustus). Functional Programming in JavaScript: How and Why - Bits and Pieces. Medium. Geraadpleegd op 28 oktober 2021, van https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
 * JSConf. (2016, 14 juni). Learning Functional Programming with JavaScript - Anjana Vakil - JSUnconf [Video]. YouTube. https://www.youtube.com/watch?v=e-5obm1G_FY
