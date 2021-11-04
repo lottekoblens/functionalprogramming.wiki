@@ -152,7 +152,7 @@ function changeQuestionToWord(data) {
 
 ### API
 
-Toen was het zover dat we een API moesten gaan gebruiken. Ik heb gekozen voor de API van Last FM. Uit deze API kan ik data halen over muziek. Ik ben de data gaan inladen met fetch.
+Toen was het zover dat we een API moesten gaan gebruiken. Ik heb gekozen voor de API van Last FM. Uit deze API kan ik data halen over muziek. Ik ben de data gaan inladen met fetch. De code van week 1, heb ik in een folder 'week 1' geplaatst, zodat de code nog wel terug te vinden is.
 
 ```js
 function dataOphalen() {
