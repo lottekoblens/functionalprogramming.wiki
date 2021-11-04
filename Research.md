@@ -58,6 +58,38 @@ Wanneer deze code wordt gerund, vindt er een syntax error plaats waardoor de cod
 
 Met de methode filter() wordt een nieuwe array gemaakt met alle elementen die voldoen aan de voorwaarden van de geleverde functie. Dus alle elementen waarbij de functie true returned worden in de nieuwe array opgenomen. Met de methode filter() pas je dus de originele array niet aan, maar je stopt alles in een nieuwe array. 
 
+## Return 
+
+Ik heb nog om extra uitleg gevraagd over wanneer er een return wordt gebruikt. Robert heeft het me uitgelegd met een voorbeeld in codepen. Met return geef je iets mee. Dus als je de methode map() gebruikt, moet je een return gebruiken omdat er met map() een nieuwe array wordt aangemaakt. Hetgeen wat in die array komt moet dus worden meegegeven en dat doe je met een return.
+
+```js
+let random = 5;
+let random2 = 5;
+
+function randomFunctie (int) {
+  return int * 2;
+}
+
+function randomFunctie2 () {
+  random2 = random2 * 2;
+}
+
+random = randomFunctie(random);
+
+console.log(random);
+
+
+let array = [1,2,3,4,5];
+
+let newArray = array.map(item => {
+  return item * 2;
+})
+
+let newArray2 = array.forEach(item => {
+  console.log(item);
+})
+```
+
 ## **Bronnen:**
 * Recio, S. (2019, 21 augustus). Functional Programming in JavaScript: How and Why - Bits and Pieces. Medium. Geraadpleegd op 28 oktober 2021, van https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
 * JSConf. (2016, 14 juni). Learning Functional Programming with JavaScript - Anjana Vakil - JSUnconf [Video]. YouTube. https://www.youtube.com/watch?v=e-5obm1G_FY
