@@ -197,7 +197,7 @@ dataOphalen();
 
 ### Dag 2
 
-Vandaag ben ik verder gegaan met de API data. Ik ben data gaan verwijderen wat ik niet nodig heb en ik ben een key gaan veranderen om mijn dataset voor mezelf overzichtelijker te maken. Ik heb me verdiept in een forEach en ben dit gaan toepassen in mijn functies. Verder ben ik ook gaan uitzoeken hoe ik een key kon gaan aanpassen. Dit moest met een Object.defineProperty. Ik begreep niet goed hoe dit werkt, dus ik ben daar [research](https://github.com/lottekoblens/functionalprogramming/wiki/Research) naar gaan doen. 
+Vandaag ben ik verder gegaan met de API data. Ik ben data gaan verwijderen wat ik niet nodig heb en ik ben een key gaan veranderen om mijn dataset voor mezelf overzichtelijker te maken. Ik heb me verdiept in een forEach en ben dit gaan toepassen in mijn functies. Verder ben ik ook gaan uitzoeken hoe ik een key kon gaan aanpassen. Dit moest met een Object.defineProperty. Ik begreep niet goed hoe dit werkt, dus ik ben daar [research](https://github.com/lottekoblens/functionalprogramming/wiki/Research) naar gaan doen. Ik merkte dat ik met Sam goed kon overleggen als ik ergens niet uitkwam en andersom was dat hetzelfde. Daarom zijn we bij elkaar gaan zitten. We hebben allebei nog weinig ervaring met JavaScript, maar kunnen elkaar soms wel helpen door gewoon even mee te kijken en te overleggen. 
 
 ``` javascript
 const deleteUnusedData = data => {
