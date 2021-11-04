@@ -191,7 +191,7 @@ const changeKey = data => {
 }
 ```
 
-Hierna heb ik de values van duration en listeners van een string naar een Integer omgezet, zodat ik hier later eventueel berekeningen mee kan doen. En ik heb alle objecten uit m'n dataset gehaald waarbij de duration gelijk was aan 0. Een nummer heeft namelijk altijd een duration die groter is dan 0 dus door de nummers eruit te halen die een duration hebben van 0 heb ik mijn dataset een beetje kunnen opschonen. Verder ben ik veel bezig geweest met de documentatie en het in orde maken van m'n readme en wiki.
+Hierna heb ik de values van duration en listeners van een string naar een Integer omgezet, zodat ik hier later eventueel berekeningen mee kan doen. En ik heb alle objecten uit m'n dataset gehaald waarbij de duration gelijk was aan 0. Een nummer heeft namelijk altijd een duration die groter is dan 0 dus door de nummers eruit te halen die een duration hebben van 0 heb ik mijn dataset een weer verder kunnen opschonen. 
 
 ### Code voor oplevering
 
